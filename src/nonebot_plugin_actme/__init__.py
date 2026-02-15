@@ -1,22 +1,20 @@
-# from nonebot import logger, require
-from nonebot.plugin import PluginMetadata  # , inherit_supported_adapters
+"""
+nonebot-plugin-actme
 
-# require("nonebot_plugin_uninfo")
-# require("nonebot_plugin_alconna")
-# require("nonebot_plugin_localstore")
-# require("nonebot_plugin_apscheduler")
+唔唔？你想被xx嘛~？禁言/点赞/戳一戳互动插件
+"""
+
+from nonebot.plugin import PluginMetadata
+
+from . import handlers as handlers
 from .config import Config
 
 __plugin_meta__ = PluginMetadata(
-    name="名称",
-    description="描述",
-    usage="用法",
-    type="application",  # application: 功能性插件 | library: 库插件
+    name="actme",
+    description="唔唔？你想被xx嘛~？禁言/点赞/戳一戳互动插件",
+    usage="禁我 / 赞我 / 戳我",
+    type="application",
     homepage="https://github.com/Misty02600/nonebot-plugin-actme",
     config=Config,
-    # supported_adapters=inherit_supported_adapters(
-    #     "nonebot_plugin_alconna", "nonebot_plugin_uninfo"
-    # ),
     supported_adapters={"~onebot.v11"},
-    extra={"author": "Misty02600 <your@mail.com>"},
 )
